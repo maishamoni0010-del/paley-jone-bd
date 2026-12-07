@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="bn">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#10251d">
+  <title>Paley Jone BD</title>
+  <style>
+    *{box-sizing:border-box} body{margin:0;font-family:system-ui,"Noto Sans Bengali",sans-serif;background:#f4f7f5;color:#17231d}
+    header{background:#10251d;color:white;padding:22px 18px 28px;border-radius:0 0 24px 24px}
+    .top{display:flex;justify-content:space-between;align-items:center;gap:12px}
+    .brand{font-size:21px;font-weight:800;letter-spacing:.2px}.tag{font-size:12px;color:#c8dfd2;margin-top:3px}
+    .pill{border:1px solid #759887;border-radius:999px;padding:7px 11px;font-size:12px;color:#e3f4e9}
+    h1{font-size:25px;line-height:1.4;margin:25px 0 8px}
+    header p{color:#d4e4da;margin:0;line-height:1.7;font-size:14px}
+    .actions{display:flex;gap:10px;margin-top:18px;flex-wrap:wrap}
+    button{border:0;border-radius:12px;padding:12px 16px;font-size:14px;font-weight:700;cursor:pointer}
+    .primary{background:#b9f1ce;color:#123522}.secondary{background:#254638;color:white;border:1px solid #567565}
+    main{max-width:760px;margin:auto;padding:18px}
+    .notice{background:#fff8e8;border:1px solid #f0dcae;color:#70531a;border-radius:14px;padding:12px 14px;font-size:13px;line-height:1.6;margin:0 0 18px}
+    .section-title{font-size:18px;margin:22px 0 12px}
+    .stats{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
+    .card{background:white;border:1px solid #e4ebe6;border-radius:16px;padding:16px;box-shadow:0 3px 12px #183b2410}
+    .muted{color:#68776e;font-size:13px}.value{font-size:22px;font-weight:800;margin-top:6px}
+    .task{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:10px}
+    .task strong{display:block;font-size:15px}.task small{color:#6b786f}
+    .task button{background:#e5f6eb;color:#1b6039;padding:9px 12px}
+    .footer{text-align:center;color:#748078;font-size:12px;padding:25px 10px}
+    .modal{display:none;position:fixed;inset:0;background:#0008;align-items:center;justify-content:center;padding:18px}
+    .modal.show{display:flex}.dialog{background:white;border-radius:18px;padding:20px;width:min(100%,380px)}
+    .dialog h2{margin:0 0 8px;font-size:20px}.dialog p{font-size:14px;line-height:1.6;color:#5e6b63}
+    @media(min-width:600px){h1{font-size:32px}.stats{grid-template-columns:repeat(4,1fr)}}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="top">
+      <div><div class="brand">Paley Jone BD</div><div class="tag">সহজ কাজ • শেখা • শেয়ার</div></div>
+      <span class="pill">বাংলাদেশ</span>
+    </div>
+    <h1>স্বাগতম Paley Jone BD-তে</h1>
+    <p>সহজ অনলাইন কাজের ধারণা, কাজের নিয়ম এবং নিজের অগ্রগতি এক জায়গায় দেখুন।</p>
+    <div class="actions">
+      <button class="primary" onclick="showInfo('রেজিস্ট্রেশন','এটি এখন প্রাথমিক ডেমো। নিরাপদ অ্যাকাউন্ট ব্যবস্থা তৈরি হলে রেজিস্ট্রেশন চালু হবে।')">রেজিস্ট্রেশন</button>
+      <button class="secondary" onclick="showInfo('লগইন','লগইন সুবিধা পরবর্তী ধাপে নিরাপদ সার্ভারের সঙ্গে যুক্ত করা হবে।')">লগইন</button>
+    </div>
+  </header>
+  <main>
+    <div class="notice"><b>ডেমো সংস্করণ:</b> এখানে দেখানো কাজ, ব্যালেন্স বা আয় বাস্তব নয়। কোনো টাকা জমা দেবেন না এবং কাউকে ব্যক্তিগত তথ্য বা পাসওয়ার্ড দেবেন না।</div>
+    <h2 class="section-title">আপনার ড্যাশবোর্ড</h2>
+    <div class="stats">
+      <div class="card"><div class="muted">মোট কাজ</div><div class="value">০</div></div>
+      <div class="card"><div class="muted">সম্পন্ন কাজ</div><div class="value">০</div></div>
+      <div class="card"><div class="muted">ডেমো ব্যালেন্স</div><div class="value">৳০</div></div>
+      <div class="card"><div class="muted">শেয়ার</div><div class="value">০</div></div>
+    </div>
+    <h2 class="section-title">সহজ কাজের নমুনা</h2>
+    <div class="card">
+      <div class="task"><div><strong>নিয়ম পড়ে দেখা</strong><small>নির্দেশনা বুঝে নেওয়ার নমুনা</small></div><button onclick="showInfo('নিয়ম পড়ে দেখা','এটি শুধু নমুনা কাজ। এখনো কোনো পুরস্কার বা অর্থ প্রদান করা হয় না।')">দেখুন</button></div>
+      <div class="task"><div><strong>সাধারণ জ্ঞান কুইজ</strong><small>শেখার জন্য ছোট কুইজ</small></div><button onclick="showInfo('সাধারণ জ্ঞান কুইজ','কুইজ ফিচার পরবর্তী ধাপে যোগ করা হবে।')">দেখুন</button></div>
+      <div class="task"><div><strong>বন্ধুর সঙ্গে শেয়ার</strong><small>প্রজেক্টের তথ্য শেয়ার করার নমুনা</small></div><button onclick="shareSite()">শেয়ার</button></div>
+    </div>
+    <h2 class="section-title">Admin</h2>
+    <div class="card"><strong>Founder & Main Admin</strong><p class="muted">এই প্ল্যাটফর্মের পরিচালনা ও কাজ যাচাইয়ের ব্যবস্থা পরবর্তী ধাপে তৈরি হবে।</p></div>
+    <div class="footer">© 2026 Paley Jone BD · প্রাথমিক ডেমো</div>
+  </main>
+  <div class="modal" id="modal" onclick="if(event.target===this)closeInfo()">
+    <div class="dialog"><h2 id="modalTitle"></h2><p id="modalText"></p><button class="primary" onclick="closeInfo()">ঠিক আছে</button></div>
+  </div>
+  <script>
+    function showInfo(title,text){document.getElementById('modalTitle').textContent=title;document.getElementById('modalText').textContent=text;document.getElementById('modal').classList.add('show')}
+    function closeInfo(){document.getElementById('modal').classList.remove('show')}
+    async function shareSite(){
+      const data={title:'Paley Jone BD',text:'Paley Jone BD - প্রাথমিক ডেমো'};
+      if(navigator.share){try{await navigator.share(data)}catch(e){}}
+      else{showInfo('শেয়ার','এই পেজের লিংক কপি করে শেয়ার করতে পারবেন।')}
+    }
+  </script>
+</body>
+</html>
